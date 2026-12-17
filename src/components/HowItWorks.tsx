@@ -34,7 +34,7 @@ export default function HowItWorks() {
           <Frame
             icon={CircleIcon}
             title="Envie seus dados para análise"
-            subtitle="Verificação do vínculo e das condições do seu caso."
+            subtitle="Verificação do vínculo e das condições do seu convênio."
           >
             <Image
               src={SearchImg.src}

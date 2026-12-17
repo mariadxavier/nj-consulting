@@ -46,13 +46,6 @@ class Data {
         address: 'Servidores públicos da Prefeitura',
       },
       {
-        id: '7',
-        name: 'Boa Esperança - MG',
-        imgSrc:
-          'https://scwqngibmkqfotxnuhwo.supabase.co/storage/v1/object/public/nj-consulting/boa-esperanca-prefeitura.jpg',
-        address: 'Servidores públicos da Prefeitura',
-      },
-      {
         id: '8',
         name: 'Ribeirão Preto - SP',
         imgSrc:
@@ -72,6 +65,118 @@ class Data {
         imgSrc:
           'https://scwqngibmkqfotxnuhwo.supabase.co/storage/v1/object/public/nj-consulting/goias-estado.jpeg',
         address: 'Servidores públicos do Estado',
+      },
+      {
+        id: '11',
+        name: 'Contagem',
+        imgSrc:
+          'https://scwqngibmkqfotxnuhwo.supabase.co/storage/v1/object/public/nj-consulting/contagem-prefeitura.jpg',
+        address: 'Servidores públicos da Prefeitura e do Estado',
+      },
+      {
+        id: '12',
+        name: 'Montes Claros',
+        imgSrc:
+          'https://scwqngibmkqfotxnuhwo.supabase.co/storage/v1/object/public/nj-consulting/montes-claros-prefeitura.jpg',
+        address: 'Servidores públicos da Prefeitura e do Estado',
+      },
+      {
+        id: '13',
+        name: 'São Paulo - SP',
+        imgSrc:
+          'https://scwqngibmkqfotxnuhwo.supabase.co/storage/v1/object/public/nj-consulting/sp-prefeitura.jpg',
+        address: 'Servidores públicos da Prefeitura e do Estado',
+      },
+      {
+        id: '14',
+        name: 'Cajamar - SP',
+        imgSrc:
+          'https://scwqngibmkqfotxnuhwo.supabase.co/storage/v1/object/public/nj-consulting/cajamar-prefeitura.jpg',
+        address: 'Servidores públicos da Prefeitura e do Estado',
+      },
+      {
+        id: '131',
+        name: 'Barretos - SP',
+        imgSrc:
+          'https://scwqngibmkqfotxnuhwo.supabase.co/storage/v1/object/public/nj-consulting/barretos-prefeitura.jpeg',
+        address: 'Servidores públicos da Prefeitura e do Estado',
+      },
+      {
+        id: '141',
+        name: 'Bauru - SP',
+        imgSrc:
+          'https://scwqngibmkqfotxnuhwo.supabase.co/storage/v1/object/public/nj-consulting/bauru-prefeitura.jpg',
+        address: 'Servidores públicos da Prefeitura e do Estado',
+      },
+      {
+        id: '15',
+        name: 'Hortolândia - SP',
+        imgSrc:
+          'https://scwqngibmkqfotxnuhwo.supabase.co/storage/v1/object/public/nj-consulting/hortolandia-prefeitura.jpg',
+        address: 'Servidores públicos da Prefeitura e do Estado',
+      },
+      {
+        id: '16',
+        name: 'Itapeva - SP',
+        imgSrc:
+          'https://scwqngibmkqfotxnuhwo.supabase.co/storage/v1/object/public/nj-consulting/itapeva-prefeitura.jpeg',
+        address: 'Servidores públicos da Prefeitura e do Estado',
+      },
+      {
+        id: '17',
+        name: 'Peruíbe - SP',
+        imgSrc:
+          'https://scwqngibmkqfotxnuhwo.supabase.co/storage/v1/object/public/nj-consulting/peruibe-prefeitura.jpg',
+        address: 'Servidores públicos da Prefeitura e do Estado',
+      },
+      {
+        id: '18',
+        name: 'Pilar do Sul - SP',
+        imgSrc:
+          'https://scwqngibmkqfotxnuhwo.supabase.co/storage/v1/object/public/nj-consulting/pilar-do-sul-prefeitura.jpg',
+        address: 'Servidores públicos da Prefeitura e do Estado',
+      },
+      {
+        id: '19',
+        name: 'Presidente Venceslau - SP',
+        imgSrc:
+          'https://scwqngibmkqfotxnuhwo.supabase.co/storage/v1/object/public/nj-consulting/presidente-venceslau-prefeitura.jpg',
+        address: 'Servidores públicos da Prefeitura e do Estado',
+      },
+      {
+        id: '20',
+        name: 'Sorocaba - SP',
+        imgSrc:
+          'https://scwqngibmkqfotxnuhwo.supabase.co/storage/v1/object/public/nj-consulting/sorocaba-prefeitura.jpg',
+        address: 'Servidores públicos da Prefeitura e do Estado',
+      },
+      {
+        id: '21',
+        name: 'Registro - SP',
+        imgSrc:
+          'https://scwqngibmkqfotxnuhwo.supabase.co/storage/v1/object/public/nj-consulting/registro-prefeitura.jpg',
+        address: 'Servidores públicos da Prefeitura e do Estado',
+      },
+      {
+        id: '22',
+        name: 'Camaçari - BA',
+        imgSrc:
+          'https://scwqngibmkqfotxnuhwo.supabase.co/storage/v1/object/public/nj-consulting/camacari-prefeitura.jpg',
+        address: 'Servidores públicos da Prefeitura e do Estado',
+      },
+      {
+        id: '23',
+        name: 'Luís Eduardo Magalhães - BA',
+        imgSrc:
+          'https://scwqngibmkqfotxnuhwo.supabase.co/storage/v1/object/public/nj-consulting/luiz-eduardo-magalhaes-prefeitura.jpg',
+        address: 'Servidores públicos da Prefeitura e do Estado',
+      },
+      {
+        id: '24',
+        name: 'São Gonçalo - RJ',
+        imgSrc:
+          'https://scwqngibmkqfotxnuhwo.supabase.co/storage/v1/object/public/nj-consulting/sao-goncalo-prefeiura.jpg',
+        address: 'Servidores públicos da Prefeitura e do Estado',
       },
     ];
     return ourPlaces;
